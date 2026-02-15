@@ -1,0 +1,251 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+  
+    
+    height: 100vh;
+     width: 100vw;
+    overflow: hidden;
+  opacity: 0.8;
+  background-color: #F8F9FD;
+  font-family: Arial, Helvetica, sans-serif;
+
+
+}
+
+#sideBar{
+    display: flex;
+    flex-direction: column;
+    justify-content: baseline;
+    width: 10vw;
+    height: 90vh;
+    background:#FFFFFF;
+    border: 1px solid #E2E8F0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+       margin-top: 0.5rem;
+
+}
+
+#heading1{
+    margin-bottom: 3rem;
+    border-bottom: 1px solid black;
+     padding: 20px;
+     display: flex;
+     justify-content: center;
+     align-items: center; 
+}
+#list1{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+     list-style: none;
+}
+#list1 li{
+    margin: 1rem;
+    text-align: center;
+     
+}
+#list1 li:hover{
+background-color:rgba(255, 255, 255, 0.08);
+color: #38bdf8;
+}
+
+#sideBar{
+    margin-right: 15px;
+}
+
+ #nav{
+display: flex;
+flex-direction: column;
+width: 6rem;
+border: 2px solid black;
+}
+ div{
+    display: flex;
+    
+} 
+#list{
+    display: flex;
+ justify-content: space-between;
+  list-style: none;
+  align-items: center;
+}
+#list12{
+    display: flex;
+    list-style: none;
+  
+}
+#list12 li{
+    margin-right: 1.5rem;
+}
+#nav{
+    width: 80vw;
+    padding: 2rem;
+   margin-top: 0.5rem;
+    border-radius: 12px;
+   background:#FFFFFF;
+    border: 1px solid #E2E8F0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+main{
+    margin-left: 2rem;
+    margin-top: 2 rem;
+}
+#input1{
+    padding: 0.5rem;
+    padding-right: 6rem;
+    border-radius: 25px;
+    /* border:1px solid black; */
+box-shadow: 0 2px 0.6;
+}
+.box{
+     list-style: none;
+}
+.box1{
+    display: flex;
+    flex-direction: column;
+    background-color: #6291E9;
+    padding: 1.8rem;
+    border-radius: 12px;
+           text-align: center;
+
+   }
+   .box2{
+    display: flex;
+    flex-direction: column;
+    background-color: #FFC960;
+      padding: 1.8rem;
+       border-radius: 12px;
+              text-align: center;
+
+   }
+   .box3{
+    display: flex;
+    flex-direction: column;
+    background-color: #FFB98A;
+      padding: 1.8rem;
+      padding-right: 1.4rem;
+       border-radius: 12px;
+              text-align: center;
+
+   }
+   .box4{
+    display: flex;
+    flex-direction: column;
+    background-color: #D5F2F0;
+      padding: 1.8rem;
+       border-radius: 12px;
+       text-align: center;
+   }
+   .box5{
+    display: flex;
+    flex-direction: column;
+    background-color: #D3F5D6;
+      padding: 1.8rem;
+    border-radius: 12px;
+           text-align: center;
+
+    
+    }
+   .box{
+    display: flex;
+    justify-content: space-around;
+      padding: 1rem;
+     
+       border-radius: 12px;
+   }
+   .value{
+    text-align: center;
+   }
+   .card2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 2rem;
+   }
+   #btn1{
+ background-color: #296ae3;
+ padding: 1rem;
+ border-radius: 14px;
+ text-decoration: none;
+ color: black;
+   }
+   .input2{
+    margin-top: 2rem;
+   }
+   #input2{
+    padding: 0.8rem;
+    padding-right: 0.4rem;
+    border-radius: 10%;
+    outline: none;
+    border: none;
+    box-shadow: 2px 2px 4px;
+   }
+   #heading3{
+   
+    padding: 2rem;
+    margin-top: 1.8rem;
+    opacity: 0.8;
+   }
+   #mainSection{
+    width: 95%;
+     background-color: #F8F9FD;
+     margin-top: 2rem;
+   }
+   form{
+    margin-top: 2rem;
+   }
+   #submit{
+    background-color: #296ae3;
+ padding: 1rem;
+ border-radius: 14px;
+   }
+   form div input{
+  
+  
+   width: 40%;
+    background:#FFFFFF;
+    border: 1px solid #E2E8F0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    height: 2rem;
+    margin-bottom: 2rem;
+    height: 4rem;
+    border-radius: 25px;
+   }
+/* label{
+    padding-top: 25px;
+}
+#importance{
+    padding-bottom: 2rem;
+} */
+select{
+     background:#FFFFFF;
+    border: 1px solid #E2E8F0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+   padding: 1.5rem;
+   border-radius: 2rem;
+
+}
+form div{
+    display: flex;
+    align-items: baseline;
+    margin-left:1rem;
+}
+label{
+    margin-right: 1rem;
+}
+#submit{
+    margin-left: 6rem;
+    margin-top:2rem ;
+    padding: 10px 16px;
+}
+#mainSection{
+    padding-bottom:2rem ;
+}
+#impbtn1{
+list-style: none;
+
+}
